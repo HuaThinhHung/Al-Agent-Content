@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Workflow Marketing AI – Dễ hiểu</title>
+<style>
+  body {
+    font-family: 'Segoe UI', -apple-system, sans-serif;
+    background: linear-gradient(135deg, #fef6e4 0%, #f3d2c1 100%);
+    margin: 0;
+    padding: 40px 20px;
+    color: #001858;
+  }
+  .container { max-width: 1100px; margin: 0 auto; }
+  h1 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 8px;
+    color: #001858;
+  }
+  .subtitle {
+    text-align: center;
+    color: #5a6378;
+    margin-bottom: 50px;
+    font-size: 16px;
+  }
+  .flow {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    align-items: center;
+  }
+  .step {
+    background: #fff;
+    border-radius: 20px;
+    padding: 24px 32px;
+    box-shadow: 0 6px 24px rgba(0,24,88,0.08);
+    width: 100%;
+    max-width: 720px;
+    border-left: 6px solid #f582ae;
+    transition: transform 0.2s;
+  }
+  .step:hover { transform: translateX(4px); }
+  .step.dual {
+    max-width: 720px;
+    background: transparent;
+    box-shadow: none;
+    border-left: none;
+    padding: 0;
+    display: flex;
+    gap: 16px;
+  }
+  .step.dual .half {
+    flex: 1;
+    background: #fff;
+    border-radius: 20px;
+    padding: 24px;
+    box-shadow: 0 6px 24px rgba(0,24,88,0.08);
+    border-left: 6px solid #8bd3dd;
+  }
+  .step.dual .half.right { border-left-color: #f9bc60; }
+  .num {
+    display: inline-block;
+    background: #f582ae;
+    color: white;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 32px;
+    font-weight: bold;
+    margin-right: 12px;
+    font-size: 14px;
+  }
+  .step.dual .half .num { background: #8bd3dd; color: #001858; }
+  .step.dual .half.right .num { background: #f9bc60; }
+  .title {
+    font-size: 19px;
+    font-weight: 700;
+    display: inline-block;
+    vertical-align: middle;
+  }
+  .desc {
+    margin-top: 12px;
+    font-size: 14.5px;
+    line-height: 1.7;
+    color: #3a4256;
+  }
+  .arrow {
+    color: #f582ae;
+    font-size: 28px;
+    margin: 14px 0;
+    font-weight: bold;
+  }
+  .loop {
+    background: linear-gradient(135deg, #001858, #172c66);
+    color: #fef6e4;
+    border-left-color: #fef6e4;
+  }
+  .loop .desc { color: #d8dbe7; }
+  .loop .num { background: #fef6e4; color: #001858; }
+  .summary {
+    margin-top: 50px;
+    padding: 30px;
+    background: #001858;
+    color: #fef6e4;
+    border-radius: 20px;
+    text-align: center;
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .summary h3 { margin-top: 0; color: #f9bc60; }
+  .summary p { font-size: 15px; line-height: 1.7; margin: 8px 0; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Quy Trình Sản Xuất Content Bằng AI</h1>
+  <p class="subtitle">Phiên bản dành cho team Marketing – đọc một lần là hiểu</p>
+
+  <div class="flow">
+
+    <div class="step">
+      <span class="num">1</span><span class="title">Bắt đầu từ cảm hứng</span>
+      <div class="desc">Mọi chiến dịch đều khởi nguồn từ một lookbook mới, một xu hướng đang nóng trên TikTok, hay một insight vừa nhặt được từ khách hàng. Đây là nguyên liệu thô – càng đa dạng thì content sinh ra càng phong phú.</div>
+    </div>
+
+    <div class="arrow">↓</div>
+
+    <div class="step">
+      <span class="num">2</span><span class="title">Đi săn dữ liệu viral</span>
+      <div class="desc">Apify hoạt động như một trinh sát tự động, lùng sục TikTok, Facebook, Instagram để gom về những bài đang viral và hashtag đang hot. Nhờ vậy ta biết thị trường đang nói gì thay vì đoán mò.</div>
+    </div>
+
+    <div class="arrow">↓</div>
+
+    <div class="step">
+      <span class="num">3</span><span class="title">Hiểu khán giả là ai</span>
+      <div class="desc">Trước khi viết bất cứ điều gì, phải biết mình đang nói chuyện với ai. Mẹ bỉm 30 tuổi và sinh viên Gen Z mê streetwear không thể đọc cùng một giọng văn. Ta phác hoạ chân dung: họ đau ở đâu, khao khát điều gì, lướt mạng vào giờ nào.</div>
+    </div>
+
+    <div class="arrow">↓</div>
+
+    <div class="step">
+      <span class="num">4</span><span class="title">Nạp DNA thương hiệu vào Claude</span>
+      <div class="desc">Đây là trái tim của cả quy trình. Claude Code đóng vai trò bộ não – lưu giữ giọng nói, phong cách hình ảnh, những bài đã từng thành công và những điều tuyệt đối không được nói. Mọi content sau đó đều soi gương qua bộ não này.</div>
+    </div>
+
+    <div class="arrow">↓</div>
+
+    <div class="step">
+      <span class="num">5</span><span class="title">Lên kế hoạch trước khi tạo</span>
+      <div class="desc">Mỗi bài có một câu hook để giữ chân trong 3 giây đầu, một góc nhìn đủ mới để không lẫn vào đám đông, và một CTA rõ ràng dẫn đến hành động. Carousel thì vạch sẵn cấu trúc từng slide.</div>
+    </div>
+
+    <div class="arrow">↓</div>
+
+    <div class="step">
+      <span class="num">6</span><span class="title">Antigravity OS – Cỗ máy prompt</span>
+      <div class="desc">Chỉ cần gõ <b>/facebook</b>, <b>/tiktok</b>, <b>/carousel</b> hay <b>/infographic</b>, cỗ máy tự chọn đúng công thức prompt cho từng định dạng. Đây là điểm khác biệt giữa dùng AI tuỳ hứng và vận hành AI có hệ thống.</div>
+    </div>
+
+    <div class="arrow">↓</div>
+
+    <div class="step dual">
+      <div class="half">
+        <span class="num">7A</span><span class="title">AI viết chữ</span>
+        <div class="desc">Caption, hook, kịch bản TikTok, hashtag, copywriting – mọi câu chữ đều do AI sinh ra, dựa trên DNA thương hiệu đã nạp.</div>
+      </div>
+      <div class="half right">
+        <span class="num">7B</span><span class="title">AI vẽ hình</span>
+        <div class="desc">Kie.ai và ComfyUI cho ra moodboard, infographic, ảnh carousel, thumbnail – song song với dòng chữ và gặp nhau ở bước kiểm định.</div>
+      </div>
+    </div>
+
+    <div class="arrow">↓</div>
+
+    <div class="step">
+      <span class="num">8</span><span class="title">Kiểm định chất lượng</span>
+      <div class="desc">Soi lại đúng giọng brand chưa, tone có phù hợp khán giả chưa, hình ảnh có ăn nhập chữ không, có quá generic không, có vi phạm chính sách quảng cáo hay bản quyền không. Nếu chưa đạt, quay lại tinh chỉnh prompt rồi tạo lại – đừng ngại regenerate.</div>
+    </div>
+
+    <div class="arrow">↓</div>
+
+    <div class="step">
+      <span class="num">9</span><span class="title">Xuất bản và lưu trữ</span>
+      <div class="desc">Đóng gói theo từng định dạng rồi đưa vào thư viện content có cấu trúc rõ ràng. Mỗi file đặt tên theo quy chuẩn để sau này tìm lại dễ dàng, không thất lạc giữa hàng trăm version.</div>
+    </div>
+
+    <div class="arrow">↓</div>
+
+    <div class="step">
+      <span class="num">10</span><span class="title">Phân phối thông minh</span>
+      <div class="desc">Đẩy qua Buffer, Meta Business Suite, TikTok Studio để đăng đúng giờ vàng. Với bài quan trọng, chạy A/B testing – cùng nội dung nhưng thử hai hook hoặc hai thumbnail khác nhau để xem khán giả phản ứng với phiên bản nào hơn.</div>
+    </div>
+
+    <div class="arrow">↓</div>
+
+    <div class="step loop">
+      <span class="num">11</span><span class="title">Đo lường và học lại</span>
+      <div class="desc">Đây là bước bị bỏ quên nhiều nhất nhưng quan trọng nhất. Sau khi đăng, theo dõi bài nào reach cao, tỷ lệ tương tác tốt, tạo ra chuyển đổi. Những bài thắng được nạp ngược lại vào Claude làm tài liệu tham khảo mới. Càng chạy lâu, hệ thống càng hiểu thương hiệu, càng sinh content tốt hơn.</div>
+    </div>
+
+  </div>
+
+  <div class="summary">
+    <h3>Tóm lại bằng một dòng</h3>
+    <p>Cảm hứng → Săn dữ liệu → Hiểu khán giả → Nạp DNA brand → Lên kế hoạch → Prompt có hệ thống → Tạo chữ &amp; hình → Kiểm định → Xuất bản → Phân phối → Đo lường → Học lại → Lặp.</p>
+    <p style="opacity:0.85;font-style:italic;margin-top:16px">Một vòng tròn khép kín. Mỗi vòng quay, content lại tốt hơn vòng trước.</p>
+  </div>
+
+</div>
+</body>
+</html>
